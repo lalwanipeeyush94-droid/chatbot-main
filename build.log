@@ -1,0 +1,57 @@
+
+> chatbot@3.1.0 build C:\Users\deepa\OneDrive\Desktop\chatbot-main
+> tsx lib/db/migrate && next build ""
+
+Running migrations...
+{
+  severity_local: 'NOTICE',
+  severity: 'NOTICE',
+  code: '42P06',
+  message: 'schema "drizzle" already exists, skipping',
+  file: 'schemacmds.c',
+  line: '132',
+  routine: 'CreateSchemaCommand'
+}
+{
+  severity_local: 'NOTICE',
+  severity: 'NOTICE',
+  code: '42P07',
+  message: 'relation "__drizzle_migrations" already exists, skipping',
+  file: 'parse_utilcmd.c',
+  line: '207',
+  routine: 'transformCreateStmt'
+}
+Migrations completed in 8161 ms
+⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of C:\Users\deepa\package-lock.json as the root directory.
+ To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+ Detected additional lockfiles: 
+   * C:\Users\deepa\OneDrive\Desktop\chatbot-main\pnpm-lock.yaml
+
+▲ Next.js 16.2.0 (Turbopack)
+- Environments: .env.local
+- Cache Components enabled
+- Experiments (use with caution):
+  ✓ appNewScrollHandler
+  ✓ cachedNavigations
+  ✓ inlineCss
+  ✓ prefetchInlining
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 59s
+  Running TypeScript ...
+Failed to type check.
+
+./app/(chat)/actions.ts:33:36
+Type error: Property 'gatewayOrder' does not exist on type '{ id: string; name: string; provider: string; description: string; }'.
+
+  [90m31 |[0m     prompt: getTextFromMessage(message),
+  [90m32 |[0m     providerOptions: {
+[31m[1m>[0m [90m33 |[0m       gateway: { order: titleModel.gatewayOrder },
+  [90m   |[0m                                    [31m[1m^[0m
+  [90m34 |[0m     },
+  [90m35 |[0m   });
+  [90m36 |[0m   [36mreturn[0m text
+Next.js build worker exited with code: 1 and signal: null
+ ELIFECYCLE  Command failed with exit code 1.
